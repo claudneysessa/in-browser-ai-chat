@@ -697,6 +697,21 @@ button {
   text-align: center;
 }
 
+.course-credit {
+  display: flex;
+  justify-content: center;
+  gap: 8px 18px;
+  margin-top: 6px;
+  color: var(--faint);
+  font-size: 9px;
+  text-align: center;
+}
+
+.course-credit strong {
+  color: var(--muted);
+  font-weight: 650;
+}
+
 .sidebar-backdrop {
   display: none;
 }
@@ -780,6 +795,11 @@ button {
 
   .composer-wrap {
     padding-inline: 12px;
+  }
+
+  .course-credit {
+    flex-direction: column;
+    gap: 2px;
   }
 
   .messages {

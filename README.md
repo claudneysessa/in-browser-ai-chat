@@ -25,6 +25,18 @@ Ele nasceu como aprofundamento autoral das aulas de Web AI de Erick Wendel na
 pós-graduação em Engenharia de Software com IA Aplicada. Não é afiliado ao
 Ollama; a referência está apenas na familiaridade de um chat local.
 
+## Notas do curso
+
+- **Instituição:** UNIPDS.
+- **Curso:** pós-graduação em Engenharia de Software com IA Aplicada.
+- **Referência didática:** aulas de Web AI ministradas por Erick Wendel.
+- **Natureza deste repositório:** aprofundamento autoral para estudo e
+  portfólio; não é material oficial do professor ou da instituição.
+
+O projeto preserva a ideia demonstrada em aula — IA executada no navegador — e
+a expande com identidade própria, persistência local, gestão de cache, pesquisa
+com fontes, testes, documentação bilíngue e publicação contínua.
+
 ## O que já funciona
 
 - download, cache, carregamento e remoção independente do modelo;

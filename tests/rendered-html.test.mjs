@@ -37,6 +37,10 @@ test("renderiza a experiência IAí? em português", async () => {
   assert.doesNotMatch(html, /class="brand-mark"|class="welcome-mark"/);
   assert.match(html, /Qwen2\.5-0\.5B-Instruct/);
   assert.match(html, /Histórico por 7 dias/);
+  assert.match(html, /Powered by/);
+  assert.match(html, /Claudney Sarti Sessa/);
+  assert.match(html, /Web AI com Erick Wendel/);
+  assert.match(html, /UNIPDS/);
   assert.doesNotMatch(html, /codex-preview|Your site is taking shape/i);
 });
 

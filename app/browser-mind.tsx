@@ -744,6 +744,15 @@ export function BrowserMind() {
                 ? "Pesquisa online pela Wikipédia · inferência local · fontes visíveis"
                 : "Modelo pequeno para fins educacionais. As respostas podem conter erros."}
           </p>
+          <div className="course-credit" aria-label="Créditos do projeto">
+            <span>
+              Powered by <strong>Claudney Sarti Sessa</strong>
+            </span>
+            <span>
+              Web AI com Erick Wendel · Engenharia de Software com IA Aplicada
+              · UNIPDS
+            </span>
+          </div>
         </footer>
       </section>
     </main>

@@ -26,6 +26,18 @@ It began as an original extension of Erick Wendel's Web AI classes in the
 Software Engineering with Applied AI graduate program. It is not affiliated
 with Ollama; only the familiar local-chat product idea served as inspiration.
 
+## Course notes
+
+- **Institution:** UNIPDS.
+- **Program:** graduate program in Software Engineering with Applied AI.
+- **Teaching reference:** Web AI classes taught by Erick Wendel.
+- **Repository status:** an original study and portfolio extension, not
+  official material from the instructor or institution.
+
+The project keeps the class premise — AI running in the browser — and extends
+it with an original identity, local persistence, cache management, cited
+retrieval, tests, bilingual documentation, and continuous deployment.
+
 ## Working features
 
 - model download, caching, loading, and independent removal;
