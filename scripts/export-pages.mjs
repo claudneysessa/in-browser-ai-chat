@@ -30,6 +30,9 @@ await mkdir(new URL("../dist/client/", import.meta.url), { recursive: true });
 const html = (await response.text()).replaceAll(
   "/assets/",
   "/in-browser-ai-chat/assets/",
+).replaceAll(
+  "/in-browser-ai-chat/in-browser-ai-chat/assets/",
+  "/in-browser-ai-chat/assets/",
 );
 await writeFile(new URL("../dist/client/index.html", import.meta.url), html);
 await writeFile(new URL("../dist/client/.nojekyll", import.meta.url), "");
