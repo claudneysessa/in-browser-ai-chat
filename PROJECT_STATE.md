@@ -5,10 +5,10 @@
 ## Identidade
 
 - Pasta: `E:\GitHub\projects\in-browser-ai-chat`.
-- Repositório: ainda não criado.
-- Demonstração: somente local.
+- Repositório: `https://github.com/claudneysessa/in-browser-ai-chat`.
+- Demonstração: `https://claudneysessa.github.io/in-browser-ai-chat/`.
 - Branch: `main`.
-- Versão: MVP local.
+- Versão: MVP público.
 
 ## Estado validado
 
@@ -30,18 +30,18 @@ git diff --check
 
 ## Último marco
 
-- Commit: ainda não criado.
-- Entrega: primeira prévia local.
+- Commit: `16e63a2`.
+- Entrega: repositório público, CI e GitHub Pages validados.
 
 ## Próximo passo recomendado
 
-- Validar o download e uma conversa real com pesquisa em dispositivo WebGPU.
+- Ampliar a validação para outros dispositivos e GPUs.
 
 ## Pendências
 
 - Testar GPUs e resoluções previstas pelo padrão do portfólio.
 - Confirmar tamanho efetivo do download e comportamento da expiração.
-- Definir licença, mídia, CI e estratégia de publicação.
+- Tratar alertas transitivos de segurança quando houver atualização compatível.
 
 ## Decisões abertas
 
