@@ -30,7 +30,7 @@ git diff --check
 
 ```text
 README.md
-README.en.md
+README.pt-BR.md
 PROJECT_STATE.md
 CHANGELOG.md
 MODEL_CARD.md
